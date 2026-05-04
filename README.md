@@ -20,6 +20,11 @@ A Python-based intelligent voice assistant that can perform tasks like playing m
 - pywhatkit  
 - Wikipedia API  
 
+
+
+👨‍💻 Author
+
+Darshil Golaniya
 ---
 
 ## ⚙️ Installation
@@ -30,7 +35,3 @@ cd VoicePilot-AI
 pip install -r requirements.txt
 python main.py
 
-
-👨‍💻 Author
-
-Darshil Golaniya
